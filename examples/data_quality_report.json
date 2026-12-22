@@ -1,0 +1,577 @@
+{
+  "run_id": "20261222T071305-e218cd",
+  "run_at": "2026-12-22T07:13:05+00:00",
+  "as_of": "2026-12-01",
+  "thresholds": {
+    "min_ocr_confidence": 60.0,
+    "warn_ocr_confidence": 80.0,
+    "max_age_years": 5.0,
+    "min_chunk_words": 3,
+    "max_chunk_words": 400,
+    "near_duplicate_jaccard": 0.9
+  },
+  "reconciliation": {
+    "added": [],
+    "changed": [],
+    "deleted": [],
+    "unchanged": [
+      "CE-DT-100_RevB_padmount_transformer.pdf",
+      "CE-DT-100_RevC_padmount_transformer.pdf",
+      "CE-FS-050_RevD_fuse_field_guide_SCANNED.pdf",
+      "CE-FS-051_RevB_cutout_checklist_SCANNED.pdf",
+      "CE-GN-001_RevA_crew_notes.pdf",
+      "CE-GN-002_RevA_switching_checklist.pdf",
+      "CE-QR-105_RevA_quick_reference_card.pdf",
+      "CE-SR-210_RevA_copy_from_sharepoint.pdf",
+      "CE-SR-210_RevA_relay_breaker_maintenance.pdf",
+      "field_notes_scan.pdf"
+    ]
+  },
+  "summary": {
+    "documents": 10,
+    "by_status": {
+      "superseded": 1,
+      "published": 6,
+      "quarantined": 2,
+      "duplicate": 1
+    },
+    "issues": {
+      "critical": 5,
+      "warning": 10,
+      "info": 1
+    },
+    "issues_by_check": {
+      "metadata": {
+        "critical": 2
+      },
+      "doc_id_mismatch": {
+        "warning": 2
+      },
+      "ocr_confidence": {
+        "critical": 1
+      },
+      "freshness": {
+        "warning": 3
+      },
+      "empty_pages": {
+        "warning": 1
+      },
+      "encoding": {
+        "warning": 1
+      },
+      "broken_reference": {
+        "warning": 2
+      },
+      "personal_data": {
+        "warning": 1
+      },
+      "duplicate_document": {
+        "critical": 1
+      },
+      "superseded_revision": {
+        "info": 1
+      },
+      "conflicting_values": {
+        "critical": 1
+      }
+    },
+    "published_chunks": 65,
+    "held_chunks": 2,
+    "mean_published_score": 85.8
+  },
+  "decisions": {
+    "CE-DT-100_RevB_padmount_transformer.pdf": {
+      "source_file": "CE-DT-100_RevB_padmount_transformer.pdf",
+      "doc_id": "CE-DT-100",
+      "revision": "B",
+      "status": "superseded",
+      "reasons": [
+        "CE-DT-100 Rev B is superseded by Rev C; excluded from the index"
+      ],
+      "published_chunks": [],
+      "held_chunks": {},
+      "score": 100
+    },
+    "CE-DT-100_RevC_padmount_transformer.pdf": {
+      "source_file": "CE-DT-100_RevC_padmount_transformer.pdf",
+      "doc_id": "CE-DT-100",
+      "revision": "C",
+      "status": "published",
+      "reasons": [],
+      "published_chunks": [
+        "CE-DT-100-rC-p1-text-000",
+        "CE-DT-100-rC-p2-text-001",
+        "CE-DT-100-rC-p2-table-002",
+        "CE-DT-100-rC-p2-table_row-003",
+        "CE-DT-100-rC-p2-table_row-004",
+        "CE-DT-100-rC-p2-table_row-005",
+        "CE-DT-100-rC-p2-table-006",
+        "CE-DT-100-rC-p2-table_row-007",
+        "CE-DT-100-rC-p2-table_row-008",
+        "CE-DT-100-rC-p2-table_row-009",
+        "CE-DT-100-rC-p2-table_row-010",
+        "CE-DT-100-rC-p2-table_row-011",
+        "CE-DT-100-rC-p2-table_row-012",
+        "CE-DT-100-rC-p2-text-013",
+        "CE-DT-100-rC-p3-text-014",
+        "CE-DT-100-rC-p3-table-015",
+        "CE-DT-100-rC-p3-table_row-016",
+        "CE-DT-100-rC-p3-table_row-017",
+        "CE-DT-100-rC-p3-table_row-018",
+        "CE-DT-100-rC-p3-table_row-020",
+        "CE-DT-100-rC-p3-table_row-021",
+        "CE-DT-100-rC-p3-figure-022",
+        "CE-DT-100-rC-p3-text-023",
+        "CE-DT-100-rC-p4-figure-024",
+        "CE-DT-100-rC-p4-text-025",
+        "CE-DT-100-rC-p5-procedure-026",
+        "CE-DT-100-rC-p5-text-027",
+        "CE-DT-100-rC-p5-procedure-028",
+        "CE-DT-100-rC-p5-table-029",
+        "CE-DT-100-rC-p5-table_row-030",
+        "CE-DT-100-rC-p5-table_row-031",
+        "CE-DT-100-rC-p5-table_row-032",
+        "CE-DT-100-rC-p5-table_row-033"
+      ],
+      "held_chunks": {
+        "CE-DT-100-rC-p3-table_row-019": "conflict: Bay-O-Net sensing fuse for kVA 500"
+      },
+      "score": 75
+    },
+    "CE-FS-050_RevD_fuse_field_guide_SCANNED.pdf": {
+      "source_file": "CE-FS-050_RevD_fuse_field_guide_SCANNED.pdf",
+      "doc_id": "CE-FS-050",
+      "revision": "D",
+      "status": "published",
+      "reasons": [],
+      "published_chunks": [
+        "CE-FS-050-rD-p1-text-000",
+        "CE-FS-050-rD-p1-text-001",
+        "CE-FS-050-rD-p1-table-002",
+        "CE-FS-050-rD-p1-table_row-003",
+        "CE-FS-050-rD-p1-table_row-004",
+        "CE-FS-050-rD-p1-table_row-005",
+        "CE-FS-050-rD-p1-table_row-006",
+        "CE-FS-050-rD-p1-table_row-007",
+        "CE-FS-050-rD-p1-procedure-008"
+      ],
+      "held_chunks": {},
+      "score": 100
+    },
+    "CE-FS-051_RevB_cutout_checklist_SCANNED.pdf": {
+      "source_file": "CE-FS-051_RevB_cutout_checklist_SCANNED.pdf",
+      "doc_id": "CE-FS-081",
+      "revision": null,
+      "status": "quarantined",
+      "reasons": [
+        "missing revision",
+        "page 1 OCR confidence 30.7 is unusable"
+      ],
+      "published_chunks": [],
+      "held_chunks": {},
+      "score": 40
+    },
+    "CE-GN-001_RevA_crew_notes.pdf": {
+      "source_file": "CE-GN-001_RevA_crew_notes.pdf",
+      "doc_id": "CE-GN-001",
+      "revision": "A",
+      "status": "published",
+      "reasons": [],
+      "published_chunks": [
+        "CE-GN-001-rA-p1-text-000",
+        "CE-GN-001-rA-p1-text-001"
+      ],
+      "held_chunks": {},
+      "score": 70
+    },
+    "CE-GN-002_RevA_switching_checklist.pdf": {
+      "source_file": "CE-GN-002_RevA_switching_checklist.pdf",
+      "doc_id": "CE-GN-020",
+      "revision": "A",
+      "status": "published",
+      "reasons": [],
+      "published_chunks": [
+        "CE-GN-020-rA-p1-text-000"
+      ],
+      "held_chunks": {},
+      "score": 95
+    },
+    "CE-QR-105_RevA_quick_reference_card.pdf": {
+      "source_file": "CE-QR-105_RevA_quick_reference_card.pdf",
+      "doc_id": "CE-QR-105",
+      "revision": "A",
+      "status": "published",
+      "reasons": [],
+      "published_chunks": [
+        "CE-QR-105-rA-p1-text-000",
+        "CE-QR-105-rA-p1-table-001",
+        "CE-QR-105-rA-p1-table_row-002",
+        "CE-QR-105-rA-p1-table_row-004",
+        "CE-QR-105-rA-p1-text-005"
+      ],
+      "held_chunks": {
+        "CE-QR-105-rA-p1-table_row-003": "conflict: Bay-O-Net sensing fuse for kVA 500"
+      },
+      "score": 75
+    },
+    "CE-SR-210_RevA_copy_from_sharepoint.pdf": {
+      "source_file": "CE-SR-210_RevA_copy_from_sharepoint.pdf",
+      "doc_id": "CE-SR-210",
+      "revision": "A",
+      "status": "duplicate",
+      "reasons": [
+        "byte-identical copy of CE-SR-210_RevA_relay_breaker_maintenance.pdf"
+      ],
+      "published_chunks": [],
+      "held_chunks": {},
+      "score": 75
+    },
+    "CE-SR-210_RevA_relay_breaker_maintenance.pdf": {
+      "source_file": "CE-SR-210_RevA_relay_breaker_maintenance.pdf",
+      "doc_id": "CE-SR-210",
+      "revision": "A",
+      "status": "published",
+      "reasons": [],
+      "published_chunks": [
+        "CE-SR-210-rA-p1-text-000",
+        "CE-SR-210-rA-p1-text-001",
+        "CE-SR-210-rA-p1-table-002",
+        "CE-SR-210-rA-p1-table_row-003",
+        "CE-SR-210-rA-p1-table_row-004",
+        "CE-SR-210-rA-p1-table_row-005",
+        "CE-SR-210-rA-p1-table_row-006",
+        "CE-SR-210-rA-p1-table-007",
+        "CE-SR-210-rA-p1-table_row-008",
+        "CE-SR-210-rA-p1-table_row-009",
+        "CE-SR-210-rA-p1-table_row-010",
+        "CE-SR-210-rA-p1-table_row-011",
+        "CE-SR-210-rA-p2-text-012",
+        "CE-SR-210-rA-p2-figure-013",
+        "CE-SR-210-rA-p2-procedure-014"
+      ],
+      "held_chunks": {},
+      "score": 100
+    },
+    "field_notes_scan.pdf": {
+      "source_file": "field_notes_scan.pdf",
+      "doc_id": null,
+      "revision": null,
+      "status": "quarantined",
+      "reasons": [
+        "missing doc_id, revision"
+      ],
+      "published_chunks": [],
+      "held_chunks": {},
+      "score": 70
+    }
+  },
+  "issues": [
+    {
+      "check": "metadata",
+      "severity": "critical",
+      "message": "missing revision",
+      "source_file": "CE-FS-051_RevB_cutout_checklist_SCANNED.pdf",
+      "doc_id": "CE-FS-081",
+      "chunk_ids": [],
+      "details": {
+        "missing": [
+          "revision"
+        ]
+      }
+    },
+    {
+      "check": "doc_id_mismatch",
+      "severity": "warning",
+      "message": "file name says CE-FS-051 but the document says CE-FS-081 (OCR misread or mislabeled file)",
+      "source_file": "CE-FS-051_RevB_cutout_checklist_SCANNED.pdf",
+      "doc_id": "CE-FS-081",
+      "chunk_ids": [],
+      "details": {
+        "filename_id": "CE-FS-051",
+        "content_id": "CE-FS-081"
+      }
+    },
+    {
+      "check": "ocr_confidence",
+      "severity": "critical",
+      "message": "page 1 OCR confidence 30.7 is unusable",
+      "source_file": "CE-FS-051_RevB_cutout_checklist_SCANNED.pdf",
+      "doc_id": "CE-FS-081",
+      "chunk_ids": [],
+      "details": {
+        "page": 1,
+        "confidence": 30.7
+      }
+    },
+    {
+      "check": "freshness",
+      "severity": "warning",
+      "message": "no effective date found",
+      "source_file": "CE-FS-051_RevB_cutout_checklist_SCANNED.pdf",
+      "doc_id": "CE-FS-081",
+      "chunk_ids": [],
+      "details": {}
+    },
+    {
+      "check": "empty_pages",
+      "severity": "warning",
+      "message": "pages with no extractable content: [2]",
+      "source_file": "CE-GN-001_RevA_crew_notes.pdf",
+      "doc_id": "CE-GN-001",
+      "chunk_ids": [],
+      "details": {
+        "pages": [
+          2
+        ]
+      }
+    },
+    {
+      "check": "encoding",
+      "severity": "warning",
+      "message": "encoding damage ['\u00c3\u00a9', '\u00e2\u20ac\u2122'] in 1 chunk(s)",
+      "source_file": "CE-GN-001_RevA_crew_notes.pdf",
+      "doc_id": "CE-GN-001",
+      "chunk_ids": [
+        "CE-GN-001-rA-p1-text-001"
+      ],
+      "details": {
+        "samples": [
+          "\u00c3\u00a9",
+          "\u00e2\u20ac\u2122"
+        ]
+      }
+    },
+    {
+      "check": "broken_reference",
+      "severity": "warning",
+      "message": "refers to Table 9-9, which is not in the document",
+      "source_file": "CE-GN-001_RevA_crew_notes.pdf",
+      "doc_id": "CE-GN-001",
+      "chunk_ids": [
+        "CE-GN-001-rA-p1-text-001"
+      ],
+      "details": {
+        "reference": "Table 9-9"
+      }
+    },
+    {
+      "check": "broken_reference",
+      "severity": "warning",
+      "message": "refers to Figure 7-2, which is not in the document",
+      "source_file": "CE-GN-001_RevA_crew_notes.pdf",
+      "doc_id": "CE-GN-001",
+      "chunk_ids": [
+        "CE-GN-001-rA-p1-text-001"
+      ],
+      "details": {
+        "reference": "Figure 7-2"
+      }
+    },
+    {
+      "check": "personal_data",
+      "severity": "warning",
+      "message": "personal contact details (email, phone) will be redacted",
+      "source_file": "CE-GN-001_RevA_crew_notes.pdf",
+      "doc_id": "CE-GN-001",
+      "chunk_ids": [
+        "CE-GN-001-rA-p1-text-001"
+      ],
+      "details": {
+        "kinds": [
+          "email",
+          "phone"
+        ]
+      }
+    },
+    {
+      "check": "freshness",
+      "severity": "warning",
+      "message": "effective 2019-01-15 is 7.9 years old (limit 5); confirm it is still current",
+      "source_file": "CE-GN-001_RevA_crew_notes.pdf",
+      "doc_id": "CE-GN-001",
+      "chunk_ids": [],
+      "details": {
+        "effective_date": "2019-01-15",
+        "age_years": 7.9
+      }
+    },
+    {
+      "check": "doc_id_mismatch",
+      "severity": "warning",
+      "message": "file name says CE-GN-002 but the document says CE-GN-020 (OCR misread or mislabeled file)",
+      "source_file": "CE-GN-002_RevA_switching_checklist.pdf",
+      "doc_id": "CE-GN-020",
+      "chunk_ids": [],
+      "details": {
+        "filename_id": "CE-GN-002",
+        "content_id": "CE-GN-020"
+      }
+    },
+    {
+      "check": "metadata",
+      "severity": "critical",
+      "message": "missing doc_id, revision",
+      "source_file": "field_notes_scan.pdf",
+      "doc_id": null,
+      "chunk_ids": [],
+      "details": {
+        "missing": [
+          "doc_id",
+          "revision"
+        ]
+      }
+    },
+    {
+      "check": "freshness",
+      "severity": "warning",
+      "message": "no effective date found",
+      "source_file": "field_notes_scan.pdf",
+      "doc_id": null,
+      "chunk_ids": [],
+      "details": {}
+    },
+    {
+      "check": "duplicate_document",
+      "severity": "critical",
+      "message": "byte-identical copy of CE-SR-210_RevA_relay_breaker_maintenance.pdf",
+      "source_file": "CE-SR-210_RevA_copy_from_sharepoint.pdf",
+      "doc_id": "CE-SR-210",
+      "chunk_ids": [],
+      "details": {
+        "duplicate_of": "CE-SR-210_RevA_relay_breaker_maintenance.pdf"
+      }
+    },
+    {
+      "check": "superseded_revision",
+      "severity": "info",
+      "message": "CE-DT-100 Rev B is superseded by Rev C; excluded from the index",
+      "source_file": "CE-DT-100_RevB_padmount_transformer.pdf",
+      "doc_id": "CE-DT-100",
+      "chunk_ids": [],
+      "details": {
+        "latest_revision": "C"
+      }
+    },
+    {
+      "check": "conflicting_values",
+      "severity": "critical",
+      "message": "'Bay-O-Net sensing fuse' for kVA 500 disagrees across documents: CE-DT-100 Rev C p.3: C12 (40 A); CE-QR-105 Rev A p.1: C10 (25 A)",
+      "source_file": null,
+      "doc_id": null,
+      "chunk_ids": [
+        "CE-DT-100-rC-p3-table_row-019",
+        "CE-QR-105-rA-p1-table_row-003"
+      ],
+      "details": {
+        "row_key": "kVA 500",
+        "column": "Bay-O-Net sensing fuse",
+        "values": {
+          "CE-DT-100 Rev C": "C12 (40 A)",
+          "CE-QR-105 Rev A": "C10 (25 A)"
+        }
+      }
+    }
+  ],
+  "lineage": [
+    {
+      "source_file": "CE-DT-100_RevB_padmount_transformer.pdf",
+      "sha256": "ce124965a2e4a9188c987ea993616cd02ce521a45f29f223f4ea743de8625397",
+      "doc_id": "CE-DT-100",
+      "revision": "B",
+      "status": "superseded",
+      "chunks_extracted": 34,
+      "chunks_published": 0,
+      "published_to": "data/published/chunks.jsonl"
+    },
+    {
+      "source_file": "CE-DT-100_RevC_padmount_transformer.pdf",
+      "sha256": "87c16f54d1a76a04c6d163c37ada979fdd2219fd1833ecf766b8d9b3e032b979",
+      "doc_id": "CE-DT-100",
+      "revision": "C",
+      "status": "published",
+      "chunks_extracted": 34,
+      "chunks_published": 33,
+      "published_to": "data/published/chunks.jsonl"
+    },
+    {
+      "source_file": "CE-FS-050_RevD_fuse_field_guide_SCANNED.pdf",
+      "sha256": "c75cd1939700f3e45c3f5303a9336dcffdb1a035a2bc6c8740a36cdfde737e50",
+      "doc_id": "CE-FS-050",
+      "revision": "D",
+      "status": "published",
+      "chunks_extracted": 9,
+      "chunks_published": 9,
+      "published_to": "data/published/chunks.jsonl"
+    },
+    {
+      "source_file": "CE-FS-051_RevB_cutout_checklist_SCANNED.pdf",
+      "sha256": "3207a2f2cee21860d33a11b15297e725b6895e55aa373938a98f5596afdfeba6",
+      "doc_id": "CE-FS-081",
+      "revision": null,
+      "status": "quarantined",
+      "chunks_extracted": 4,
+      "chunks_published": 0,
+      "published_to": "data/published/chunks.jsonl"
+    },
+    {
+      "source_file": "CE-GN-001_RevA_crew_notes.pdf",
+      "sha256": "5ad6f572a98a32bb1034182db154ca76176c7afeaef3ea36fc035f719c5dbf3c",
+      "doc_id": "CE-GN-001",
+      "revision": "A",
+      "status": "published",
+      "chunks_extracted": 2,
+      "chunks_published": 2,
+      "published_to": "data/published/chunks.jsonl"
+    },
+    {
+      "source_file": "CE-GN-002_RevA_switching_checklist.pdf",
+      "sha256": "139ded5bd199aef0ade4d4d60b5db74785d3b5337f45ea16e8613963fdadc951",
+      "doc_id": "CE-GN-020",
+      "revision": "A",
+      "status": "published",
+      "chunks_extracted": 1,
+      "chunks_published": 1,
+      "published_to": "data/published/chunks.jsonl"
+    },
+    {
+      "source_file": "CE-QR-105_RevA_quick_reference_card.pdf",
+      "sha256": "3023d92c5c308c2bd797102f396100d114d5fb6daad01fbfc9561159b4ecd5dd",
+      "doc_id": "CE-QR-105",
+      "revision": "A",
+      "status": "published",
+      "chunks_extracted": 6,
+      "chunks_published": 5,
+      "published_to": "data/published/chunks.jsonl"
+    },
+    {
+      "source_file": "CE-SR-210_RevA_copy_from_sharepoint.pdf",
+      "sha256": "30c7b03126211bbbc9ddddc4fd1cbe7eb4b2713c48862096049c9258adbaa3b1",
+      "doc_id": "CE-SR-210",
+      "revision": "A",
+      "status": "duplicate",
+      "chunks_extracted": 15,
+      "chunks_published": 0,
+      "published_to": "data/published/chunks.jsonl"
+    },
+    {
+      "source_file": "CE-SR-210_RevA_relay_breaker_maintenance.pdf",
+      "sha256": "30c7b03126211bbbc9ddddc4fd1cbe7eb4b2713c48862096049c9258adbaa3b1",
+      "doc_id": "CE-SR-210",
+      "revision": "A",
+      "status": "published",
+      "chunks_extracted": 15,
+      "chunks_published": 15,
+      "published_to": "data/published/chunks.jsonl"
+    },
+    {
+      "source_file": "field_notes_scan.pdf",
+      "sha256": "86f94363cf460b852fdce6679068d1c18e6066df6f92ad01f29a1358478957be",
+      "doc_id": null,
+      "revision": null,
+      "status": "quarantined",
+      "chunks_extracted": 1,
+      "chunks_published": 0,
+      "published_to": "data/published/chunks.jsonl"
+    }
+  ]
+}

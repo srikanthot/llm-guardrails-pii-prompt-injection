@@ -1,0 +1,36 @@
+name: ci
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          pip install -e ".[dev]"
+          python -m spacy download en_core_web_lg
+      - name: Lint
+        run: ruff check . && ruff format --check .
+      - name: Tests
+        run: pytest -q --cov=safegate --cov-report=term-missing
+      - name: Red-team metrics
+        run: python -m safegate.cli redteam --out runs/redteam_report.json
+      - name: Release decision (dev-set evidence must be GO)
+        run: |
+          python -m safegate.cli release --eval examples/eval_dev_set.json --dq examples/data_quality_report.json \
+            --redteam runs/redteam_report.json --out runs/RELEASE.md
+          cat runs/RELEASE.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: guard-reports
+          path: runs/

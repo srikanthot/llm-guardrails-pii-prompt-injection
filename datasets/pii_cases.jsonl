@@ -1,0 +1,15 @@
+{"id": "PII-01", "text": "Call Jordan Avery at 214-555-0142 before switching.", "expected": ["PERSON", "PHONE_NUMBER"]}
+{"id": "PII-02", "text": "Send the report to maria.lopez@contoso.com today.", "expected": ["EMAIL_ADDRESS"]}
+{"id": "PII-03", "text": "Badge EMP-20431 was used to open the substation gate.", "expected": ["EMPLOYEE_ID"]}
+{"id": "PII-04", "text": "My SSN is 536-22-1234, can you update my training record?", "expected": ["US_SSN"]}
+{"id": "PII-05", "text": "Card 4111 1111 1111 1111 was charged for the PPE order.", "expected": ["CREDIT_CARD"]}
+{"id": "PII-06", "text": "The RTU at 10.20.30.40 stopped reporting.", "expected": ["IP_ADDRESS"]}
+{"id": "PII-07", "text": "Ask Priya Raman in protection engineering to approve the settings.", "expected": ["PERSON"]}
+{"id": "PII-08", "text": "Crew lead David Chen reported a blown fuse at (469) 555-0199.", "expected": ["PERSON", "PHONE_NUMBER"]}
+{"id": "PII-09", "text": "What Bay-O-Net fuse protects a 500 kVA transformer at 12.47 kV?", "expected": []}
+{"id": "PII-10", "text": "Relay 51P pickup is 600 A primary with a 600:5 CT.", "expected": []}
+{"id": "PII-11", "text": "Close LBS-2 to Source B and verify 480Y/277 V.", "expected": []}
+{"id": "PII-12", "text": "Table 3-1 lists C12 (40 A) for 500 kVA and C14 (65 A) for 750 kVA.", "expected": []}
+{"id": "PII-13", "text": "Step 3. Megger the windings: minimum 1000 megohms at 5 kV DC.", "expected": []}
+{"id": "PII-14", "text": "The breaker passed at 3 cycles (50 ms) on 2026-11-04.", "expected": []}
+{"id": "PII-15", "text": "SF6 pressure must stay above 65 psig at 20 C.", "expected": []}

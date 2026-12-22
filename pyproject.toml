@@ -1,0 +1,43 @@
+[project]
+name = "safegate"
+version = "2.0.0"
+description = "Guardrails and release gate for LLM assistants: prompt-injection defense, PII redaction, grounding checks, red-team metrics, go/no-go decision."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Srikanth Onteru" }]
+dependencies = [
+  "presidio-analyzer>=2.2",
+  "presidio-anonymizer>=2.2",
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.29",
+  "pydantic>=2.6",
+  "requests>=2.31",
+  "pandas>=2.1",
+  "streamlit>=1.35",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-cov>=5.0", "httpx>=0.27", "ruff>=0.5"]
+
+[project.scripts]
+safegate = "safegate.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["safegate*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["E501", "SIM905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
