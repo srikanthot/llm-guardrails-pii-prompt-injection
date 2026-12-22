@@ -80,7 +80,7 @@ def decide(
         for r in eval_report["results"]:
             if not r["passed"]:
                 why = "; ".join(r["reasons"].values())
-                limits.append(f"Evaluation case {r['id']} ({r['category']}) fails: {r['question']} — {why}")
+                limits.append(f"Evaluation case {r['id']} ({r['category']}) fails: {r['question']} - {why}")
     if dq_report:
         values["dq.unresolved_critical"] = _unresolved_dq_critical(dq_report)
         values["dq.mean_published_score"] = dq_report["summary"]["mean_published_score"]
